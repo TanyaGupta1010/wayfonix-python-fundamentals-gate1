@@ -1,0 +1,135 @@
+
+{
+    "test_cases": [
+        {
+            "case": 1,
+            "description": "Duplicate records based on ID, email, and phone number",
+            "customers": [
+                {
+                    "id": 101,
+                    "name": "Aman",
+                    "email": "aman@gmail.com",
+                    "phone": "9876543210"
+                },
+                {
+                    "id": 102,
+                    "name": "Riya",
+                    "email": "riya@gmail.com",
+                    "phone": "9876543211"
+                },
+                {
+                    "id": 103,
+                    "name": "Rahul",
+                    "email": "aman@gmail.com",
+                    "phone": "9876543212"
+                },
+                {
+                    "id": 104,
+                    "name": "Priya",
+                    "email": "priya@gmail.com",
+                    "phone": "9876543210"
+                },
+                {
+                    "id": 101,
+                    "name": "Aman Sharma",
+                    "email": "aman2@gmail.com",
+                    "phone": "9876543215"
+                },
+                {
+                    "id": 105,
+                    "name": "Karan",
+                    "email": "invalid-email",
+                    "phone": "9876543216"
+                }
+            ]
+        },
+        {
+            "case": 2,
+            "description": "Same email with different capitalization",
+            "customers": [
+                {
+                    "id": 101,
+                    "name": "Aman",
+                    "email": "Aman@Gmail.com",
+                    "phone": "9876543210"
+                },
+                {
+                    "id": 102,
+                    "name": "Rahul",
+                    "email": "aman@gmail.com",
+                    "phone": "9876543211"
+                }
+            ]
+        },
+        {
+            "case": 3,
+            "description": "Same phone number with different spacing",
+            "customers": [
+                {
+                    "id": 101,
+                    "name": "Aman",
+                    "email": "aman@gmail.com",
+                    "phone": "987 654 3210"
+                },
+                {
+                    "id": 102,
+                    "name": "Rahul",
+                    "email": "rahul@gmail.com",
+                    "phone": "9876543210"
+                }
+            ]
+        },
+        {
+            "case": 4,
+            "description": "Missing email field",
+            "customers": [
+                {
+                    "id": 101,
+                    "name": "Aman",
+                    "phone": "9876543210"
+                },
+                {
+                    "id": 102,
+                    "name": "Rahul",
+                    "email": "rahul@gmail.com",
+                    "phone": "9876543211"
+                }
+            ]
+        },
+        {
+            "case": 5,
+            "description": "Empty customer name",
+            "customers": [
+                {
+                    "id": 101,
+                    "name": "",
+                    "email": "aman@gmail.com",
+                    "phone": "9876543210"
+                }
+            ]
+        },
+        {
+            "case": 6,
+            "description": "Invalid phone numbers",
+            "customers": [
+                {
+                    "id": 101,
+                    "name": "Aman",
+                    "email": "aman@gmail.com",
+                    "phone": "98765"
+                },
+                {
+                    "id": 102,
+                    "name": "Rahul",
+                    "email": "rahul@gmail.com",
+                    "phone": "abcdefghij"
+                }
+            ]
+        },
+        {
+            "case": 7,
+            "description": "Empty customer list",
+            "customers": []
+        }
+    ]
+}
