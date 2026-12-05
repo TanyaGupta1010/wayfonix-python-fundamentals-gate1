@@ -130,6 +130,11 @@
             "case": 7,
             "description": "Empty customer list",
             "customers": []
+        },
+        {
+            "case": 8,
+            "description": "Invalid JSON syntax - missing comma",
+            "raw_json": "[{\"id\":101,\"name\":\"Aman\" \"email\":\"aman@gmail.com\",\"phone\":\"9876543210\"}]"
         }
     ]
 }

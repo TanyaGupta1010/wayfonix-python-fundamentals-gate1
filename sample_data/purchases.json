@@ -1,0 +1,239 @@
+
+{
+    "purchases": [
+        {
+            "order_id": 1001,
+            "customer_name": "Aman",
+            "customer_category": "Premium",
+            "product": "Laptop",
+            "unit_price": 20000,
+            "quantity": 5
+        },
+        {
+            "order_id": 1002,
+            "customer_name": "Riya",
+            "customer_category": "Regular",
+            "product": "Headphones",
+            "unit_price": 2000,
+            "quantity": 3
+        },
+        {
+            "order_id": 1003,
+            "customer_name": "Rahul",
+            "customer_category": "New",
+            "product": "Keyboard",
+            "unit_price": 1500,
+            "quantity": 10
+        },
+        {
+            "order_id": 1004,
+            "customer_name": "Priya",
+            "customer_category": "Premium",
+            "product": "Monitor",
+            "unit_price": 8000,
+            "quantity": 2
+        },
+        {
+            "order_id": 1005,
+            "customer_name": "Karan",
+            "customer_category": "Regular",
+            "product": "Mouse",
+            "unit_price": 500,
+            "quantity": 12
+        }
+    ],
+    "test_cases": [
+        {
+            "case": 1,
+            "description": "Quantity discount boundary - 4 units",
+            "purchases": [
+                {
+                    "order_id": 2001,
+                    "customer_name": "Aman",
+                    "customer_category": "New",
+                    "product": "Pen",
+                    "unit_price": 100,
+                    "quantity": 4
+                }
+            ]
+        },
+        {
+            "case": 2,
+            "description": "Quantity discount boundary - 5 units",
+            "purchases": [
+                {
+                    "order_id": 2002,
+                    "customer_name": "Riya",
+                    "customer_category": "New",
+                    "product": "Notebook",
+                    "unit_price": 100,
+                    "quantity": 5
+                }
+            ]
+        },
+        {
+            "case": 3,
+            "description": "Quantity discount boundary - 10 units",
+            "purchases": [
+                {
+                    "order_id": 2003,
+                    "customer_name": "Rahul",
+                    "customer_category": "New",
+                    "product": "Marker",
+                    "unit_price": 100,
+                    "quantity": 10
+                }
+            ]
+        },
+        {
+            "case": 4,
+            "description": "Customer category discount verification",
+            "purchases": [
+                {
+                    "order_id": 2004,
+                    "customer_name": "Aman",
+                    "customer_category": "New",
+                    "product": "Bag",
+                    "unit_price": 1000,
+                    "quantity": 1
+                },
+                {
+                    "order_id": 2005,
+                    "customer_name": "Riya",
+                    "customer_category": "Regular",
+                    "product": "Bag",
+                    "unit_price": 1000,
+                    "quantity": 1
+                },
+                {
+                    "order_id": 2006,
+                    "customer_name": "Priya",
+                    "customer_category": "Premium",
+                    "product": "Bag",
+                    "unit_price": 1000,
+                    "quantity": 1
+                }
+            ]
+        },
+        {
+            "case": 5,
+            "description": "Purchase value discount boundaries",
+            "purchases": [
+                {
+                    "order_id": 2007,
+                    "customer_name": "Aman",
+                    "customer_category": "New",
+                    "product": "Item A",
+                    "unit_price": 4999,
+                    "quantity": 1
+                },
+                {
+                    "order_id": 2008,
+                    "customer_name": "Riya",
+                    "customer_category": "New",
+                    "product": "Item B",
+                    "unit_price": 5000,
+                    "quantity": 1
+                },
+                {
+                    "order_id": 2009,
+                    "customer_name": "Rahul",
+                    "customer_category": "New",
+                    "product": "Item C",
+                    "unit_price": 10000,
+                    "quantity": 1
+                }
+            ]
+        },
+        {
+            "case": 6,
+            "description": "Zero quantity",
+            "purchases": [
+                {
+                    "order_id": 2010,
+                    "customer_name": "Aman",
+                    "customer_category": "Regular",
+                    "product": "Mouse",
+                    "unit_price": 500,
+                    "quantity": 0
+                }
+            ]
+        },
+        {
+            "case": 7,
+            "description": "Negative unit price",
+            "purchases": [
+                {
+                    "order_id": 2011,
+                    "customer_name": "Riya",
+                    "customer_category": "Premium",
+                    "product": "Keyboard",
+                    "unit_price": -500,
+                    "quantity": 2
+                }
+            ]
+        },
+        {
+            "case": 8,
+            "description": "Invalid customer category",
+            "purchases": [
+                {
+                    "order_id": 2012,
+                    "customer_name": "Rahul",
+                    "customer_category": "Gold",
+                    "product": "Laptop",
+                    "unit_price": 20000,
+                    "quantity": 2
+                }
+            ]
+        },
+        {
+            "case": 9,
+            "description": "Missing product field",
+            "purchases": [
+                {
+                    "order_id": 2013,
+                    "customer_name": "Priya",
+                    "customer_category": "Regular",
+                    "unit_price": 1000,
+                    "quantity": 2
+                }
+            ]
+        },
+        {
+            "case": 10,
+            "description": "Empty purchase list",
+            "purchases": []
+        },
+        {
+            "case": 11,
+            "description": "Multiple invalid purchase records",
+            "purchases": [
+                {
+                    "order_id": 2014,
+                    "customer_name": "Aman",
+                    "customer_category": "Regular",
+                    "product": "Mouse",
+                    "unit_price": 500,
+                    "quantity": -2
+                },
+                {
+                    "order_id": 2015,
+                    "customer_name": "Riya",
+                    "customer_category": "Gold",
+                    "product": "Keyboard",
+                    "unit_price": 1000,
+                    "quantity": 2
+                },
+                {
+                    "order_id": 2016,
+                    "customer_name": "Rahul",
+                    "customer_category": "Premium",
+                    "product": "Monitor",
+                    "unit_price": 0,
+                    "quantity": 1
+                }
+            ]
+        }
+    ]
+}
